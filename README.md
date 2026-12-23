@@ -8,8 +8,8 @@
  
 i make stuff
  
-[![Email](https://img.shields.io/badge/Email-max.meln1210@gmail.com-c0392b?style=flat-square&logo=gmail&logoColor=white)](mailto:max.meln1210@gmail.com)
-[![Website](https://img.shields.io/badge/Website-notmax6677.github.io-2c3e50?style=flat-square)](https://notmax6677.github.io/)
+[![Email](https://img.shields.io/badge/email-8b0000?style=for-the-badge&logo=gmail&logoColor=white)](mailto:max.meln1210@gmail.com)
+[![Website](https://img.shields.io/badge/website-8b0000?style=for-the-badge&logo=github&logoColor=white)](https://notmax6677.github.io/)
  
 </div>
  
