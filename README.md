@@ -67,9 +67,9 @@ i make stuff
 ## GitHub stats
  
 <div align="center">
-  <img src="https://raw.githubusercontent.com/notmax6677/github-stats/master/generated/overview.svg#gh-dark-mode-only" alt="GitHub statistics overview">
-  <img src="https://raw.githubusercontent.com/notmax6677/github-stats/master/generated/languages.svg#gh-dark-mode-only" alt="Most used languages">
-  <img src="https://raw.githubusercontent.com/notmax6677/github-stats/master/generated/overview.svg#gh-light-mode-only" alt="GitHub statistics overview">
-  <img src="https://raw.githubusercontent.com/notmax6677/github-stats/master/generated/languages.svg#gh-light-mode-only" alt="Most used languages">
+  <img src="https://raw.githubusercontent.com/notmax6677/github-stats/generated/overview.svg#gh-dark-mode-only" alt="GitHub statistics overview">
+  <img src="https://raw.githubusercontent.com/notmax6677/github-stats/generated/languages.svg#gh-dark-mode-only" alt="Most used languages">
+  <img src="https://raw.githubusercontent.com/notmax6677/github-stats/generated/overview.svg#gh-light-mode-only" alt="GitHub statistics overview">
+  <img src="https://raw.githubusercontent.com/notmax6677/github-stats/generated/languages.svg#gh-light-mode-only" alt="Most used languages">
 </div>
  
