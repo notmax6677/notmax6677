@@ -23,7 +23,7 @@ i make stuff
 | [**Perlin World**](https://github.com/notmax6677/Perlin-World) | 2D terrain map generator based on Perlin noise | C++, OpenGL |
 | [**console6677**](https://github.com/notmax6677/console6677) | Website that works like a terminal, with commands and themes ([live demo](https://notmax6677.github.io/console6677/)) | SolidJS |
  
-**Open source:** Former official developer for [Rolling Rhino Remix](https://rollingrhino.org), an Ubuntu-based distro that was later succeeded by [Rhino Linux](https://rhinolinux.org).
+**Open source:** Former official developer for [Rolling Rhino Remix](https://github.com/rollingrhinoremix), an Ubuntu-based distro that was later succeeded by [Rhino Linux](https://rhinolinux.org).
  
 ## Languages
  
